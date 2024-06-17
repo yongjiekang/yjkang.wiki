@@ -21,4 +21,19 @@ https://blog.csdn.net/wusj3/article/details/71169629
 Android源代码编译完成之后运行模拟器
 https://blog.csdn.net/pcsxk/article/details/52016739
 
+android应用惯例：
+应用惯例：
+packageManager和packageManagerService
+https://www.jianshu.com/p/a301291ca845
 
+应用信息管理：
+android pms有关安装的实体类概述
+https://blog.csdn.net/xfb1989/article/details/109578941
+
+应用安装、卸载：
+apk安装
+pms开机过程（系列）
+
+应用权限管理
+android权限机制简单分析
+permissionManagerService权限管理服务
