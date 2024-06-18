@@ -37,3 +37,11 @@ pms开机过程（系列）
 应用权限管理
 android权限机制简单分析
 permissionManagerService权限管理服务
+
+
+linux图形子系统：
+http://www.wowotech.net/graphic_subsystem/graphic_subsystem_overview.html
+http://www.wowotech.net/linux_kenrel/dri_overview.html
+https://blog.csdn.net/feelabclihu/article/details/128046828
+
+
