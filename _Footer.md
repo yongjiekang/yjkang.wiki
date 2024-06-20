@@ -47,3 +47,44 @@ https://blog.csdn.net/feelabclihu/article/details/128046828
 
 android/chromium学习：
 https://blog.csdn.net/Luoshengyang?type=blog
+
+swiftui编程思想：
+https://objccn.io/products/thinking-in-swiftui
+jetpack compose编程思想：
+https://developer.android.com/develop/ui/compose/mental-model?hl=zh-cn
+flutter架构概览：
+https://docs.flutter.cn/resources/architectural-overview/
+京东APP openharmony化的跨端开发探索
+
+如何持续突破性能表现 研发模式
+https://blog.csdn.net/Taobaojishu/article/details/125401406
+HTML5、Web 引擎与跨平台移动 App 开发
+https://www.infoq.cn/article/html5-crosswalk
+前端开发编程语言的过去、现在和未来
+https://johnhax.net/2019/fe-lang/article1
+浅析 eTS 的起源和演进
+https://mp.weixin.qq.com/s/N2RPeboN8Fj0-8wBMZJ-7w
+鸿蒙生态应用开发白皮书
+https://developer.huawei.com/consumer/cn/doc/harmonyosbps?ha_source=wd&ha_sourceId=89000070
+ArkUI 开发文档
+https://gitee.com/openharmony/docs/blob/master/zhcn/application-dev/ui/Readme-CN.md
+ArkUI-X: ArkUI 跨平台开源项目
+https://gitee.com/arkui-x （目前是定向开源）
+
+
+Linux性能分析工具汇总合集
+https://zhuanlan.zhihu.com/p/52107689
+graphical profiler：
+https://developer.huawei.com/consumer/cn/huawei-graphics-profiler/
+
+lldb调试资料：
+1、https://github.com/guohongwei719/GHWBinaryMapSource
+2、https://blog.csdn.net/zlmm741/article/details/105538556
+3、https://github.com/tiann/android-native-debug
+4、https://www.lili.kim/2019/01/28/android/Debug%20Android%20Native%20with%20LLDB/
+5、https://zhuanlan.zhihu.com/p/24867284
+6、https://zhuanlan.zhihu.com/p/144188026
+7、https://blog.csdn.net/u011057800/article/details/113246752
+8、https://cloud.tencent.com/developer/article/1461530
+
+
