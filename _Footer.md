@@ -87,4 +87,75 @@ lldb调试资料：
 7、https://blog.csdn.net/u011057800/article/details/113246752
 8、https://cloud.tencent.com/developer/article/1461530
 
+用addon增强nodejs和electron应用的原生能力
+Node.js applications on embedded linux devices
+swiftshader reference implementation and fallback
+angle portable opengl(es)
+
+android架构：
+https://gityuan.com/2016/02/01/android-booting/
+掌握android系统架构，看这一篇就够了
+
+
+linux性能调优：
+linux performance and tuning guidelines
+
+性能之巅洞悉系统，企业与云计算
+
+perf--linux下的系统性能调优工具
+linux性能分析————模型和方法（宋宝华）
+linux性能优化大师（赵永刚）
+
+
+gdb调试：
+real-time debugging using gdb tracepoints and other eclipse features
+
+电子书：
+程序员的自我修养
+android系统源代码情景分析
+软件调试——张银奎
+计算机体系结构基础 第3版 胡伟武 汪文洋 苏孟豪等
+深入理解android内核设计思想（林学森）
+android群英传
+bpf performance tools linux system and application observability Brendan Gregg
+BPF之巅 洞悉linux系统和应用性能
+Introducing LLDB for linux on arm and aarch64
+linux kernel development(a through guide to the design and implementation of the linux kernel)
+clang static analyzer a check developer's guide
+linux内核完全注释（赵囧）
+
+Java调试原理初探:
+https://juejin.cn/post/6844903744266584071
+Java Platform Debugger Architecture 实现浅析
+https://blog.csdn.net/kisimple/article/details/43512725
+
+windows 10内核揭秘 张银奎
+
+深度探索c++对象模型
+深入理解linux内核架构
+
+程序是怎么跑起来的（【日】矢则久雄）
+
+
+chromium浏览器：
+https://github.com/Bulandent/blog/issues/14
+https://jishu.proginn.com/doc/5957644e48542559a
+https://developer.chrome.com/docs/chromium/renderingng-architecture?hl=zh-cn
+https://mp.weixin.qq.com/s/QqpPGWf3IVEDN1t80CZ06Q
+https://juejin.cn/post/6844903429173673997
+事件处理：
+https://developer.chrome.com/blog/inside-browser-part4?hl=zh-cn
+
+chromium参考资料：
+像素的一生演讲
+chromium多进程架构（Oliver Liu）tongdada.github.io
+深入理解浏览器原理（qq.com）
+
+the lldb debugger in freebsd
+
+Beyond Debug Information:
+Improving Program Reconstruction in LLDB
+using C++ Modules
+LLDB Tutorial: Adding debugger support for your target
+
 
